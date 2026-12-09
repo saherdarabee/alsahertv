@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Alsaher TV</string>
+
+    <!-- الأقسام -->
+    <string name="tab_channels">القنوات</string>
+    <string name="tab_series">المسلسلات</string>
+    <string name="tab_movies">الأفلام</string>
+
+    <string name="hero_title">مشاهدة بلا حدود</string>
+    <string name="hero_subtitle">أفلام  •  مسلسلات  •  قنوات متنوعة</string>
+    <string name="hero_features">بث سريع     |     جودة عالية     |     على جميع الأجهزة</string>
+    <string name="page_channels">القنوات المباشرة  •  %1$d قناة</string>
+    <string name="page_series">المسلسلات  •  %1$d مسلسل</string>
+    <string name="page_movies">الأفلام  •  %1$d فيلم</string>
+
+    <string name="row_favorites">المفضلة</string>
+    <string name="row_settings">الإعدادات</string>
+    <string name="group_other">أخرى</string>
+    <string name="empty_page">لا يوجد محتوى في هذا القسم حالياً.\nتأكد من الإنترنت ثم اختر \"تحديث المحتوى\" من الإعدادات.</string>
+    <string name="loading">جاري تحميل المحتوى…</string>
+    <string name="content_updated">تم تحديث المحتوى ✓</string>
+    <string name="content_update_failed">تعذر تحديث المحتوى، سيتم عرض آخر نسخة محفوظة</string>
+    <string name="press_back_again">اضغط رجوع مرة أخرى للخروج</string>
+
+    <string name="kind_movie">فيلم</string>
+    <string name="kind_series">مسلسل</string>
+    <string name="kind_channel">بث مباشر</string>
+    <string name="badge_live">مباشر</string>
+
+    <!-- التفاصيل -->
+    <string name="play">▶  تشغيل</string>
+    <string name="play_first">▶  تشغيل الحلقة الأولى</string>
+    <string name="fav_add">☆  أضف للمفضلة</string>
+    <string name="fav_remove">★  في المفضلة</string>
+    <string name="episodes_count">%1$d حلقة</string>
+    <string name="parts_count">%1$d أجزاء</string>
+    <string name="loading_episodes">جاري تحميل الحلقات…</string>
+    <string name="load_failed">تعذر تحميل المحتوى. تحقق من الإنترنت وحاول مرة أخرى.</string>
+    <string name="no_videos">لا توجد ملفات فيديو متاحة لهذا العنصر.</string>
+    <string name="not_found">العنصر غير موجود، ربما تم تحديث المكتبة.</string>
+
+    <!-- المشغّل -->
+    <string name="stream_error">تعذر تشغيل: %1$s</string>
+    <string name="channel_hint">%1$s   (%2$d / %3$d)   ▲▼ لتغيير القناة</string>
+
+    <!-- البحث -->
+    <string name="action_search">بحث</string>
+    <string name="search_hint">ابحث عن قناة أو مسلسل أو فيلم…</string>
+    <string name="search_type_more">اكتب حرفين على الأقل</string>
+    <string name="search_results">%1$d نتيجة</string>
+    <string name="search_no_results">لا توجد نتائج</string>
+
+    <!-- الإعدادات -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_appearance">المظهر والألوان</string>
+    <string name="settings_appearance_hint">اختر الثيم الذي يريحك، يتم تطبيقه فوراً</string>
+    <string name="settings_card_size">حجم البطاقات</string>
+    <string name="settings_content">المحتوى</string>
+    <string name="settings_app">التطبيق</string>
+    <string name="action_refresh">تحديث المحتوى الآن</string>
+    <string name="action_clear_cache">مسح الذاكرة المؤقتة</string>
+    <string name="action_update">فحص تحديث التطبيق</string>
+    <string name="action_about">حول التطبيق</string>
+    <string name="cache_cleared">تم مسح الذاكرة المؤقتة، جاري إعادة التحميل…</string>
+    <string name="version_label">الإصدار %1$s</string>
+
+    <!-- التحديث -->
+    <string name="update_available">تحديث جديد متوفر: %1$s</string>
+    <string name="update_default_notes">نسخة جديدة من Alsaher TV فيها تحسينات وإصلاحات.</string>
+    <string name="update_now">تحديث الآن</string>
+    <string name="later">لاحقاً</string>
+    <string name="up_to_date">أنت تستخدم أحدث نسخة ✓</string>
+    <string name="update_check_failed">تعذر فحص التحديثات حالياً</string>
+    <string name="update_not_configured">التحديث التلقائي غير مفعّل لهذه النسخة (لم يتم ضبط مستودع GitHub)</string>
+    <string name="downloading_update">جاري تنزيل التحديث…</string>
+    <string name="update_download_failed">فشل تنزيل التحديث</string>
+    <string name="allow_unknown_sources">اسمح لـ Alsaher TV بتثبيت التطبيقات، ثم ارجع واضغط تحديث مرة أخرى</string>
+    <string name="install_failed">تعذر فتح شاشة التثبيت</string>
+
+    <string name="about_title">Alsaher TV — الساهر</string>
+    <string name="about_message">الإصدار %1$s\n\nتطبيق مجاني لمشاهدة القنوات المباشرة والمسلسلات والأفلام.\nيتم تحديث المحتوى تلقائياً كل بضع ساعات، ويتم تحديث التطبيق نفسه تلقائياً عند صدور نسخة جديدة.\n\nالمحتوى الافتراضي مصدره روابط عامة ومجانية (قنوات iptv-org وأفلام الملكية العامة من Internet Archive).</string>
+    <string name="ok">حسناً</string>
+</resources>

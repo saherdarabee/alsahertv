@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/home_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.leanback.widget.VerticalGridView
+        android:id="@+id/page_grid"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:paddingTop="92dp"
+        android:paddingBottom="40dp" />
+
+    <LinearLayout
+        android:id="@+id/top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="84dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="40dp"
+        android:paddingEnd="40dp">
+
+        <ImageView
+            android:id="@+id/top_logo"
+            android:layout_width="wrap_content"
+            android:layout_height="64dp"
+            android:adjustViewBounds="true"
+            android:contentDescription="@string/app_name"
+            android:src="@drawable/logo_app" />
+
+        <TextView
+            android:id="@+id/tab_channels"
+            style="@style/AlsaherTab"
+            android:text="@string/tab_channels" />
+
+        <TextView
+            android:id="@+id/tab_series"
+            style="@style/AlsaherTab"
+            android:text="@string/tab_series" />
+
+        <TextView
+            android:id="@+id/tab_movies"
+            style="@style/AlsaherTab"
+            android:text="@string/tab_movies" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <ProgressBar
+            android:id="@+id/top_progress"
+            style="?android:attr/progressBarStyleSmall"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:layout_marginEnd="16dp"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/btn_search"
+            style="@style/AlsaherIconButton"
+            android:contentDescription="@string/action_search"
+            android:src="@drawable/ic_search" />
+
+        <ImageView
+            android:id="@+id/btn_settings"
+            style="@style/AlsaherIconButton"
+            android:contentDescription="@string/row_settings"
+            android:src="@drawable/ic_settings" />
+    </LinearLayout>
+</FrameLayout>

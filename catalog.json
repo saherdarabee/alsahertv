@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "notice": "هذا الملف يتحكم بمحتوى Alsaher TV. أي تعديل هنا يظهر عند كل المستخدمين تلقائياً بدون تحديث التطبيق.",
+
+  "live": {
+    "playlists": [
+      { "name": "قنوات عربية", "url": "https://iptv-org.github.io/iptv/languages/ara.m3u" },
+      { "name": "قنوات رياضية مجانية", "url": "https://iptv-org.github.io/iptv/categories/sports.m3u" }
+    ],
+    "channels": []
+  },
+
+  "movies": {
+    "sections": [],
+    "archive": [
+      {
+        "title": "أُضيف حديثاً",
+        "query": "collection:(feature_films) AND mediatype:(movies)",
+        "sort": "addeddate desc",
+        "rows": 40
+      },
+      {
+        "title": "الأكثر مشاهدة",
+        "query": "collection:(feature_films) AND mediatype:(movies)",
+        "sort": "downloads desc",
+        "rows": 80
+      },
+      {
+        "title": "رسوم متحركة",
+        "query": "collection:(animationandcartoons) AND mediatype:(movies)",
+        "sort": "downloads desc",
+        "rows": 50
+      },
+      {
+        "title": "خيال علمي ورعب",
+        "query": "collection:(SciFi_Horror) AND mediatype:(movies)",
+        "sort": "downloads desc",
+        "rows": 50
+      },
+      {
+        "title": "أفلام كلاسيكية (نوار)",
+        "query": "collection:(Film_Noir) AND mediatype:(movies)",
+        "sort": "downloads desc",
+        "rows": 40
+      }
+    ]
+  },
+
+  "series": {
+    "sections": [],
+    "archive": [
+      {
+        "title": "مسلسلات كلاسيكية",
+        "query": "collection:(classic_tv) AND mediatype:(movies)",
+        "sort": "downloads desc",
+        "rows": 60
+      },
+      {
+        "title": "أُضيف حديثاً",
+        "query": "collection:(classic_tv) AND mediatype:(movies)",
+        "sort": "addeddate desc",
+        "rows": 30
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "live": {
+    "playlists": [
+      { "name": "قنوات عربية", "url": "https://iptv-org.github.io/iptv/languages/ara.m3u" },
+      { "name": "قائمتي الخاصة", "url": "https://example.com/my-channels.m3u" }
+    ],
+    "channels": [
+      {
+        "name": "قناتي",
+        "group": "News",
+        "logo": "https://example.com/logo.png",
+        "url": "https://example.com/live/stream.m3u8",
+        "headers": { "Referer": "https://example.com/" }
+      }
+    ]
+  },
+  "movies": {
+    "sections": [
+      {
+        "title": "أفلامي",
+        "items": [
+          {
+            "title": "اسم الفيلم",
+            "year": "2024",
+            "description": "وصف قصير للفيلم",
+            "poster": "https://example.com/poster.jpg",
+            "url": "https://example.com/movie.mp4"
+          },
+          {
+            "title": "فيلم من Internet Archive",
+            "archiveId": "night_of_the_living_dead"
+          }
+        ]
+      }
+    ],
+    "archive": [
+      {
+        "title": "أُضيف حديثاً",
+        "query": "collection:(feature_films) AND mediatype:(movies)",
+        "sort": "addeddate desc",
+        "rows": 40
+      }
+    ]
+  },
+  "series": {
+    "sections": [
+      {
+        "title": "مسلسلاتي",
+        "items": [
+          {
+            "title": "اسم المسلسل",
+            "poster": "https://example.com/series.jpg",
+            "description": "وصف المسلسل",
+            "episodes": [
+              { "title": "الحلقة 1", "season": 1, "url": "https://example.com/s1e1.m3u8" },
+              { "title": "الحلقة 2", "season": 1, "url": "https://example.com/s1e2.m3u8" }
+            ]
+          }
+        ]
+      }
+    ],
+    "archive": [
+      {
+        "title": "مسلسلات كلاسيكية",
+        "query": "collection:(classic_tv) AND mediatype:(movies)",
+        "sort": "downloads desc",
+        "rows": 60
+      }
+    ]
+  }
+}
